@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Vitamin supplement box">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="66" y="58" width="108" height="136" rx="12" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <rect x="66" y="58" width="108" height="40" rx="12" fill="#59B17A"/>
+  <rect x="84" y="118" width="72" height="8" rx="4" fill="#8E98A6"/>
+  <rect x="84" y="136" width="52" height="8" rx="4" fill="#D5D9E0"/>
+  <circle cx="120" cy="170" r="14" fill="#59B17A" opacity=".3"/>
+</svg>

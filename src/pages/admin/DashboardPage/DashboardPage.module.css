@@ -1,0 +1,148 @@
+.title {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.stats {
+  display: grid;
+  gap: 12px;
+  margin: 0 0 24px;
+}
+
+.stat {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
+}
+
+.statAccent {
+  border-color: var(--color-green);
+}
+
+.statLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-ink-50);
+  font-size: 13px;
+}
+
+.statValue {
+  margin-top: 10px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.panels {
+  display: grid;
+  gap: 20px;
+}
+
+.panel {
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.panelTitle {
+  padding: 20px;
+  background-color: var(--color-green-surface);
+  font-size: 17px;
+}
+
+.tableScroll {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table th {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-ink-50);
+  font-weight: 400;
+  text-align: left;
+}
+
+.table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+  border-right: 1px solid var(--color-border);
+}
+
+.table td:last-child,
+.table th:last-child {
+  border-right: none;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactions {
+  margin: 0;
+}
+
+.transaction {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.transaction:last-child {
+  border-bottom: none;
+}
+
+.transactionBody {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.transactionTitle {
+  font-size: 14px;
+}
+
+.transactionEmail {
+  color: var(--color-ink-50);
+  font-size: 12px;
+}
+
+.amount {
+  color: var(--color-green);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.amountNegative {
+  color: var(--color-danger);
+}
+
+.amountVoid {
+  color: var(--color-ink-50);
+  text-decoration: line-through;
+}
+
+@media (min-width: 768px) {
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .panels {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+}

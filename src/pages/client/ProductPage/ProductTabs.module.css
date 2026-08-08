@@ -1,0 +1,84 @@
+.panel {
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.tab {
+  min-height: 38px;
+  padding: 10px 22px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-green-10);
+  color: var(--color-green);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.tabActive {
+  background-color: var(--color-green);
+  color: var(--color-surface);
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--color-ink-70);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.reviews {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 0;
+}
+
+.review {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.reviewHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.author {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.date {
+  margin-top: 2px;
+  color: var(--color-ink-50);
+  font-size: 13px;
+}
+
+.text {
+  margin-top: 10px;
+  color: var(--color-ink-70);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.pagination {
+  margin-top: 28px;
+}
+
+@media (min-width: 768px) {
+  .panel {
+    padding: 32px;
+  }
+}

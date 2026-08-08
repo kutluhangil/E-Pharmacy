@@ -1,0 +1,82 @@
+.shell {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+  min-height: calc(100vh - var(--header-height) - 120px);
+  padding-block: 24px;
+}
+
+.promo {
+  position: relative;
+}
+
+.heading {
+  position: relative;
+  z-index: 1;
+  max-width: 620px;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.accent {
+  color: var(--color-green);
+}
+
+/* Decorative pill from the design, drawn with CSS to avoid a raster asset. */
+.pill {
+  position: absolute;
+  top: -32px;
+  right: 12%;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background:
+    linear-gradient(135deg, rgba(29, 30, 33, 0.06) 0%, rgba(29, 30, 33, 0) 46%) padding-box,
+    radial-gradient(circle at 32% 28%, #ffffff 0%, #e9ebef 62%, #d7dae0 100%);
+  box-shadow: 0 18px 40px rgba(29, 30, 33, 0.12);
+}
+
+.pill::after {
+  content: '';
+  position: absolute;
+  inset: 12% -2% 12% -2%;
+  transform: rotate(-32deg);
+  border-top: 2px solid rgba(29, 30, 33, 0.1);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 420px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .heading {
+    font-size: 44px;
+  }
+
+  .pill {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .shell {
+    grid-template-columns: minmax(0, 1fr) 420px;
+    gap: 80px;
+  }
+
+  .heading {
+    font-size: 56px;
+  }
+
+  .pill {
+    top: -60px;
+    right: 18%;
+    width: 220px;
+    height: 220px;
+  }
+}

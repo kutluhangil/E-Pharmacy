@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Eye drops">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="108" y="38" width="24" height="34" rx="6" fill="#8E98A6"/>
+  <rect x="86" y="72" width="68" height="124" rx="16" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <path d="M120 108c12 16 18 25 18 33a18 18 0 1 1-36 0c0-8 6-17 18-33Z" fill="#59B17A" opacity=".7"/>
+</svg>

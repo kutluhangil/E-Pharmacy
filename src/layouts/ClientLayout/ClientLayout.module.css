@@ -1,0 +1,16 @@
+.main {
+  flex: 1 1 auto;
+  padding-block: 24px 64px;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding-block: 32px 80px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .main {
+    padding-block: 40px 100px;
+  }
+}

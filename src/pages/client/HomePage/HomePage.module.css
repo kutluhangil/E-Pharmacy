@@ -1,0 +1,17 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    gap: 88px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .page {
+    gap: 120px;
+  }
+}

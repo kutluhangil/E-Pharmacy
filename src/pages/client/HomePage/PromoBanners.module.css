@@ -1,0 +1,62 @@
+.list {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 28px 24px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.name {
+  font-size: 15px;
+  font-weight: 500;
+  opacity: 0.8;
+}
+
+.value {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.caption {
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.action {
+  align-self: flex-start;
+  margin-top: 20px;
+}
+
+.green {
+  background-color: var(--color-green);
+  color: var(--color-surface);
+}
+
+.light {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+.dark {
+  background-color: var(--color-ink);
+  color: var(--color-surface);
+}
+
+@media (min-width: 768px) {
+  .list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .value {
+    font-size: 48px;
+  }
+}

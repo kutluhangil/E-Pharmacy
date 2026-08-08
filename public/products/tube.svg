@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Ointment tube">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="104" y="40" width="32" height="20" rx="6" fill="#8E98A6"/>
+  <path d="M84 60h72l-10 132a10 10 0 0 1-10 9h-32a10 10 0 0 1-10-9L84 60Z" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <rect x="96" y="100" width="48" height="34" rx="6" fill="#59B17A" opacity=".2"/>
+  <rect x="104" y="112" width="32" height="6" rx="3" fill="#59B17A"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Medicine bottle">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="98" y="42" width="44" height="22" rx="4" fill="#8E98A6"/>
+  <rect x="76" y="64" width="88" height="132" rx="14" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <rect x="90" y="96" width="60" height="48" rx="6" fill="#59B17A" opacity=".18"/>
+  <rect x="98" y="110" width="44" height="6" rx="3" fill="#59B17A"/>
+  <rect x="98" y="124" width="30" height="6" rx="3" fill="#8E98A6"/>
+</svg>

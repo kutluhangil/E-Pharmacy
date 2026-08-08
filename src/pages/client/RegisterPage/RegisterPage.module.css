@@ -1,0 +1,20 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form > :last-child {
+  margin-top: 4px;
+}
+
+.switch {
+  text-align: center;
+  color: var(--color-ink-50);
+  font-size: 13px;
+}
+
+.switch a:hover {
+  color: var(--color-green);
+  text-decoration: underline;
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Injection vial">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="96" y="46" width="48" height="16" rx="4" fill="#E85050"/>
+  <rect x="84" y="62" width="72" height="134" rx="12" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <rect x="84" y="130" width="72" height="66" rx="12" fill="#59B17A" opacity=".25"/>
+  <rect x="98" y="86" width="44" height="6" rx="3" fill="#8E98A6"/>
+</svg>

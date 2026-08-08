@@ -1,0 +1,22 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-ink-50);
+  transition:
+    color var(--dur) var(--ease),
+    border-color var(--dur) var(--ease);
+}
+
+.iconButton:hover {
+  border-color: var(--color-green);
+  color: var(--color-green);
+}
+
+.pagination {
+  margin-top: 24px;
+}

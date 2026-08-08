@@ -1,0 +1,89 @@
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--container-pad);
+}
+
+.rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--color-star);
+}
+
+.ratingEmpty {
+  color: var(--color-ink-30);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.badgeOpen {
+  background-color: var(--color-green-10);
+  color: var(--color-green);
+}
+
+.badgeClosed {
+  background-color: var(--color-danger-10);
+  color: var(--color-danger);
+}
+
+.badgeNeutral {
+  background-color: rgba(29, 30, 33, 0.06);
+  color: var(--color-ink-50);
+}
+
+.badgeWarning {
+  background-color: rgba(240, 163, 60, 0.12);
+  color: var(--color-warning);
+}
+
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 48px 0;
+  color: var(--color-ink-50);
+  font-size: 14px;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--color-green-20);
+  border-top-color: var(--color-green);
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+.empty {
+  padding: 48px 0;
+  text-align: center;
+  color: var(--color-ink-50);
+  font-size: 15px;
+}
+
+.errorBox {
+  padding: 16px 20px;
+  border: 1px solid var(--color-danger);
+  border-radius: var(--radius-md);
+  background-color: var(--color-danger-10);
+  color: var(--color-danger);
+  font-size: 14px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

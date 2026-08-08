@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Blister pack">
+  <rect width="240" height="240" fill="#F2F4F7"/>
+  <rect x="52" y="70" width="136" height="100" rx="12" fill="#fff" stroke="#D5D9E0" stroke-width="3"/>
+  <g fill="#59B17A" opacity=".75">
+    <circle cx="86" cy="100" r="13"/><circle cx="120" cy="100" r="13"/><circle cx="154" cy="100" r="13"/>
+    <circle cx="86" cy="140" r="13"/><circle cx="120" cy="140" r="13"/><circle cx="154" cy="140" r="13"/>
+  </g>
+</svg>

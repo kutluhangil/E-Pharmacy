@@ -1,0 +1,95 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.control {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input {
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+  font-size: 14px;
+  transition: border-color var(--dur) var(--ease);
+}
+
+.input::placeholder {
+  color: var(--color-ink-50);
+}
+
+.input:hover {
+  border-color: var(--color-border-green);
+}
+
+.input:focus {
+  border-color: var(--color-green);
+  outline: none;
+}
+
+.withIcon {
+  padding-left: 44px;
+}
+
+.icon {
+  position: absolute;
+  left: 18px;
+  color: var(--color-ink-50);
+  pointer-events: none;
+}
+
+.invalid,
+.invalid:hover,
+.invalid:focus {
+  border-color: var(--color-danger);
+}
+
+.error {
+  padding-left: 18px;
+  color: var(--color-danger);
+  font-size: 12px;
+}
+
+.select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 44px;
+}
+
+.chevron {
+  position: absolute;
+  right: 18px;
+  color: var(--color-ink-50);
+  pointer-events: none;
+}
+
+.toggle {
+  position: absolute;
+  right: 14px;
+  display: inline-flex;
+  padding: 6px;
+  border-radius: 50%;
+  color: var(--color-ink-50);
+}
+
+.toggle:hover {
+  color: var(--color-green);
+}
+
+.textarea {
+  min-height: 96px;
+  border-radius: var(--radius-md);
+  resize: vertical;
+}

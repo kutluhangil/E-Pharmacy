@@ -1,0 +1,30 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  color: var(--color-green);
+  flex-shrink: 0;
+}
+
+.word {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.light .mark {
+  color: var(--color-surface);
+}
+
+.light .word {
+  color: var(--color-surface);
+}
+
+@media (min-width: 768px) {
+  .word {
+    font-size: 20px;
+  }
+}

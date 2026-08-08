@@ -1,0 +1,17 @@
+{
+  "name": "E-Pharmacy",
+  "short_name": "E-Pharmacy",
+  "description": "Order medicine online from your nearest pharmacy.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#59B17A",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
