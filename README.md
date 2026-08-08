@@ -1,5 +1,7 @@
 # E-Pharmacy
 
+**Live:** https://e-pharmacy-murex.vercel.app — storefront at `/home`, vendor panel at `/admin/login`.
+
 A web platform for ordering medicine from online pharmacies, plus the vendor dashboard that runs
 the store behind it. Both briefs of the assignment live in one React application:
 

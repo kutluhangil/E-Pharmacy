@@ -9,7 +9,7 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import process from 'node:process'
-import { cert, initializeApp } from 'firebase-admin/app'
+import { applicationDefault, cert, initializeApp } from 'firebase-admin/app'
 import { getAuth } from 'firebase-admin/auth'
 import { getFirestore } from 'firebase-admin/firestore'
 
@@ -27,17 +27,28 @@ function loadEnv() {
 
 loadEnv()
 
-const required = ['FIREBASE_SERVICE_ACCOUNT', 'SEED_VENDOR_EMAIL', 'SEED_VENDOR_PASSWORD']
+const required = ['SEED_VENDOR_EMAIL', 'SEED_VENDOR_PASSWORD']
 const missing = required.filter((key) => !process.env[key])
 
 if (missing.length > 0) {
   throw new Error(`Missing environment variables: ${missing.join(', ')}. See .env.example.`)
 }
 
-const serviceAccountPath = resolve(process.cwd(), process.env.FIREBASE_SERVICE_ACCOUNT)
-const serviceAccount = JSON.parse(readFileSync(serviceAccountPath, 'utf8'))
+const projectId = process.env.FIREBASE_PROJECT_ID ?? process.env.VITE_FIREBASE_PROJECT_ID
 
-initializeApp({ credential: cert(serviceAccount) })
+if (!projectId) {
+  throw new Error('Set FIREBASE_PROJECT_ID (or VITE_FIREBASE_PROJECT_ID) in .env.')
+}
+
+if (process.env.FIREBASE_SERVICE_ACCOUNT) {
+  const serviceAccountPath = resolve(process.cwd(), process.env.FIREBASE_SERVICE_ACCOUNT)
+  const serviceAccount = JSON.parse(readFileSync(serviceAccountPath, 'utf8'))
+  initializeApp({ credential: cert(serviceAccount), projectId })
+} else {
+  // Falls back to Application Default Credentials (`gcloud auth application-default login`).
+  process.env.GOOGLE_CLOUD_QUOTA_PROJECT ??= projectId
+  initializeApp({ credential: applicationDefault(), projectId })
+}
 
 const db = getFirestore()
 const auth = getAuth()

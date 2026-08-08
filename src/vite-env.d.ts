@@ -12,16 +12,3 @@ interface ImportMetaEnv {
 interface ImportMeta {
   readonly env: ImportMetaEnv
 }
-
-declare module 'react-ellipsis-text' {
-  import type { ComponentType } from 'react'
-
-  const EllipsisText: ComponentType<{
-    text: string
-    length: number
-    tail?: string
-    tailClassName?: string
-  }>
-
-  export default EllipsisText
-}

@@ -11,3 +11,8 @@
 - Added the admin panel: vendor login, header, sidebar, Dashboard, All orders, All products (add/edit/delete modals), All suppliers (add/edit modals with date picker), Customers data.
 - Added the Firestore seed script and local SVG product and avatar artwork.
 - Added the Vercel SPA rewrite configuration.
+- Replaced `react-ellipsis-text` with an in-house `Truncated` component; the package ships a React 16 CommonJS build that breaks under the ESM interop.
+- Replaced the redux-persist web storage module with a local adapter for the same reason.
+- Added Firestore security rules and the composite index definitions.
+- Seed script now falls back to Application Default Credentials when no service account key is configured.
+- Deployed to Vercel: https://e-pharmacy-murex.vercel.app

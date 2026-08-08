@@ -30,3 +30,6 @@ service-account.json
 
 # Design exports
 design/
+.vercel
+.env*
+!.env.example
